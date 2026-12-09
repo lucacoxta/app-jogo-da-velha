@@ -1,4 +1,6 @@
-# Atividade 4 - Programa Jogo da velha na WEB
+# Jogo da Velha · Flutter
+
+**Jogue no navegador:** https://lucacoxta.github.io/talento-tech-apps-web/app-jogodavelha/
 
 Este é um simples jogo da velha (tic-tac-toe) desenvolvido utilizando Flutter. O jogo oferece a opção de jogar contra outra pessoa ou contra o computador, com um sistema simples de alternância entre os jogadores.
 
@@ -22,5 +24,16 @@ Este é um simples jogo da velha (tic-tac-toe) desenvolvido utilizando Flutter. 
 
 Para rodar este projeto, você precisa ter o [Flutter](https://flutter.dev) instalado no seu sistema.
 
-link de acesso ao jogo:
-https://lucacoxta.github.io/alunotalentotech./app-jogodavelha/
+## Como rodar
+
+```bash
+git clone https://github.com/lucacoxta/app-jogo-da-velha.git
+cd app-jogo-da-velha
+flutter pub get
+flutter run
+```
+
+## Autor
+
+**Lucas da Costa Ferreira**, projeto feito na formação em TIC do Talento Tech-PR
+[Portfólio](https://lucacoxta.github.io) · [LinkedIn](https://www.linkedin.com/in/lucasdacostaferreira/)
